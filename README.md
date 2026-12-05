@@ -4,12 +4,12 @@ Modern controls for the original **Resident Evil 4 (2005)** on Steam. Leon moves
 
 <table>
 <tr>
-
-<video src="https://github.com/user-attachments/assets/2660fc79-f84a-4494-ad18-84ebd0a590af" width="100%" controls muted></video>
+<td width="50%" align="center">
+<video https://github.com/user-attachments/assets/2660fc79-f84a-4494-ad18-84ebd0a590af ></video>
 
 </td>
 
-<video src="https://github.com/user-attachments/assets/942f385c-d7fe-47e9-8b7f-d8fd726c55d5" width="100%" controls muted></video>
+<video https://github.com/user-attachments/assets/942f385c-d7fe-47e9-8b7f-d8fd726c55d5 ></video>
 
 </td>
 </tr>
