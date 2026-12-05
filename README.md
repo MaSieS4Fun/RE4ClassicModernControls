@@ -3,20 +3,9 @@
 Modern controls for the original **Resident Evil 4 (2005)** on Steam. Leon moves where you push the stick, the right stick looks around, and the buttons follow the chart below.
 
 <table>
-<tr>
-<td width="50%" align="center">
+https://github.com/user-attachments/assets/2660fc79-f84a-4494-ad18-84ebd0a590af
 
-**Tuned kernel**
-<video src="https://github.com/user-attachments/assets/2660fc79-f84a-4494-ad18-84ebd0a590af" ></video>
-
-</td>
-<td width="50%" align="center">
-
-**Default Armbian config**
-<video src="https://github.com/user-attachments/assets/942f385c-d7fe-47e9-8b7f-d8fd726c55d5" ></video>
-
-</td>
-</tr>
+https://github.com/user-attachments/assets/942f385c-d7fe-47e9-8b7f-d8fd726c55d5
 </table>
 
 An Xbox controller (or any pad that Steam Input presents as one) is required. Keyboard and mouse are unchanged.
