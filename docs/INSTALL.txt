@@ -1,0 +1,60 @@
+RE4 Classic Modern Controls
+==========================
+
+Modern controls for the original Resident Evil 4 (2005, Steam).
+Use an Xbox controller, or any pad Steam Input presents as one.
+
+CONTROLLER TYPE
+---------------
+In the game, open Options, then Controller, and choose Type I
+(configuration type 1). Type II and Type III can press the wrong
+buttons. This build is made for Type I only.
+
+INSTALL
+-------
+Quit the game first. The DLL loads only when the game starts.
+
+1. Steam: right-click Resident Evil 4, Manage, Browse local files.
+2. Open the Bin32 folder (bio4.exe is in that folder).
+3. Copy xinput1_3.dll into Bin32, next to bio4.exe.
+   Do not put it in the game's root folder, and do not rename it.
+
+Typical folders:
+
+  Windows
+    C:\Program Files (x86)\Steam\steamapps\common\Resident Evil 4\Bin32\
+
+  Linux
+    ~/.local/share/Steam/steamapps/common/Resident Evil 4/Bin32/
+
+  Steam Deck
+    /home/deck/.local/share/Steam/steamapps/common/Resident Evil 4/Bin32/
+
+  Another Steam library
+    <that library>/steamapps/common/Resident Evil 4/Bin32/
+
+LINUX AND STEAM DECK
+---------------------
+Proton loads its own xinput1_3 unless you override it.
+Steam: Resident Evil 4, Properties, General, Launch Options:
+
+    WINEDLLOVERRIDES="xinput1_3=n,b" %command%
+
+n,b means native, then builtin: the DLL in Bin32 loads first.
+The same line is used on desktop Linux and on Steam Deck.
+
+With re4_tweaks (dinput8.dll) installed as well:
+
+    WINEDLLOVERRIDES="dinput8,xinput1_3=n,b" %command%
+
+UNINSTALL
+---------
+Delete Bin32/xinput1_3.dll.
+On Linux or Steam Deck, remove the WINEDLLOVERRIDES launch option.
+Delete Bin32/RE4ModernControls.ini only if you do not want the settings.
+
+Settings, if you want to change them, are in Bin32/RE4ModernControls.ini.
+Leave GameType at 1.
+
+Project page:
+https://github.com/MaSieS4Fun/RE4ClassicModernControls

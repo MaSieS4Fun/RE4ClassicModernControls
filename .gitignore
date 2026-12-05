@@ -1,0 +1,8 @@
+build/
+dist/
+# never commit game files or decompiler output (copyrighted)
+*.exe
+*.gpr
+*.rep/
+*_decomp.c
+__pycache__/
