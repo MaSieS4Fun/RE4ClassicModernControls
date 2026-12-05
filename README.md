@@ -2,6 +2,16 @@
 
 Modern controls for the original **Resident Evil 4 (2005)** on Steam. Leon moves where you push the stick, the right stick looks around, and the buttons follow the chart below.
 
+
+
+https://github.com/user-attachments/assets/942f385c-d7fe-47e9-8b7f-d8fd726c55d5
+
+
+
+https://github.com/user-attachments/assets/2660fc79-f84a-4494-ad18-84ebd0a590af
+
+
+
 An Xbox controller (or any pad that Steam Input presents as one) is required. Keyboard and mouse are unchanged.
 
 **Use controller Type I in the game.** Type II and Type III can press the wrong buttons, so this build is not meant for them. In the game: **Options → Controller → Type I** (configuration type 1). Leave `[Buttons] GameType` at `1` in `RE4ModernControls.ini` if you edit that file.
@@ -72,10 +82,6 @@ The picture above is the layout. In short, on an Xbox pad:
 Aiming stays on the right stick. On a rifle scope, the left stick's vertical axis zooms. On the lake, the harpoon pointer moves with the right stick.
 
 Quick-time events complete on their own (`AutoQTE=0` in the ini turns that off; restart the game after changing it). Everyday pickups (ammo, herbs, grenades, eggs, fish, small treasures, money) are taken with **X** without the "will you take it?" screen. Weapons, key items and the larger treasures still use that screen.
-
-## Gameplay
-
-[Sample 1](sample1.mp4) · [Sample 2](sample2.mp4)
 
 Open either file on GitHub to play it.
 
